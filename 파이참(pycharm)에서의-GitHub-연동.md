@@ -42,4 +42,4 @@
   ![](http://cfile5.uf.tistory.com/image/2653C134568E181634C088)
 
 ->Push를 클릭하면 GitHub에 push가 됩니다.
-http://cfile1.uf.tistory.com/image/21788735568E18480824F1
+![](http://cfile1.uf.tistory.com/image/21788735568E18480824F1)
