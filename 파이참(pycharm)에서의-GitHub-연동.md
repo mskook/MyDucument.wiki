@@ -1,22 +1,23 @@
 파이참 프로젝트 올리기
+
 1. 프로젝트 생성
 ![](http://cfile5.uf.tistory.com/image/21757035568DED41276C73)
 
 2.  VCS ▶ Improt into Version Control ▶ Create Git Repository...
  -> Git저장소를 만들겠는다는 의미
- 
-
- 
+![]( http://cfile7.uf.tistory.com/image/27023637568CEC2F1AD879)
 
 3. 경로지정
  -> 프로젝트의 홈을 지정
+![](http://cfile27.uf.tistory.com/image/271A2749568DF239148759)
 
 4. VCS ▶ Import into Version Control ▶ Share Project on GitHub
  -> 생성된 git repository를 GitHub에 올리는 과정입니다. 
+![](http://cfile22.uf.tistory.com/image/241D6C37568CEC30080236)
 
 
  -> GitHub repository 이름을 적어주고 share 누르면 됩니다.
-
+![](http://cfile3.uf.tistory.com/image/252C8448568DF2A6108FF0)
 
   -> 마지막입니다. 어떤 파일을 git에다 올릴껀지 물어보는데 아래 그림을 참고하세요
 
@@ -25,7 +26,7 @@
 1. commit 하기
 -> commit 하기 전에 수정된 파일은 왼쪽 창에서 파란색으로 표시됩니다. 
     아래 그림에서 노란색으로 표시한 파일을 자세히 살펴봐주세요. 파란색입니다.
-
+![](http://cfile25.uf.tistory.com/image/2448614D568DF2F22D0406)
 
 ->commit은 아래 그림과 같이 VSC▶Git▶Commit File 을 누르면 됩니다.
 
