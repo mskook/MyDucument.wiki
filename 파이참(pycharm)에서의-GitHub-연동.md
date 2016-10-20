@@ -1,7 +1,6 @@
 파이참 프로젝트 올리기
 1. 프로젝트 생성
-
-
+![](http://cfile5.uf.tistory.com/image/21757035568DED41276C73)
 
 2.  VCS ▶ Improt into Version Control ▶ Create Git Repository...
  -> Git저장소를 만들겠는다는 의미
