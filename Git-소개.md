@@ -1,4 +1,4 @@
-Git이란?
+**Git이란?**
 - 버전 관리 시스템(Version Control System)
 
 Git의 장점
