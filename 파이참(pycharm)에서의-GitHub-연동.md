@@ -23,6 +23,7 @@
 ![](http://cfile25.uf.tistory.com/image/2448614D568DF2F22D0406)
 
 파이참 Commit 및 Push 
+
 1. commit 하기
 -> commit 하기 전에 수정된 파일은 왼쪽 창에서 파란색으로 표시됩니다. 
     아래 그림에서 노란색으로 표시한 파일을 자세히 살펴봐주세요. 파란색입니다.
@@ -42,7 +43,3 @@
 
 ->Push를 클릭하면 GitHub에 push가 됩니다.
 http://cfile1.uf.tistory.com/image/21788735568E18480824F1
-
-
-
-
